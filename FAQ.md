@@ -1,6 +1,6 @@
 ## HTTPS
 
-### Why HTTPS is recommended 
+### Why HTTPS 
 
 Kubewall is using Server Sent Event ( SSE ) to show real-time updates when not used over HTTP/2 SSE suffers from a limitation to the maximum number of open connections. [Mozzila](https://developer.mozilla.org/en-US/docs/Web/API/EventSource)⤴ 
 
