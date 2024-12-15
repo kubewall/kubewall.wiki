@@ -1,1 +1,1 @@
-## Why HTTPS is recommended. 
+## HTTPS is recommended
